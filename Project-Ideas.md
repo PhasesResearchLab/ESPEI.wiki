@@ -1,0 +1,1 @@
+1. Upgrade emcee to try differential evolution move to rescue stranded walkers
