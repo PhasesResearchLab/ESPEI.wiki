@@ -1,9 +1,10 @@
 
 ## Features
 1. Support 3rd generation modeling
-2. Upgrade emcee to try differential evolution move to rescue stranded walkers
-3. Wights scale by 1/variance rather than 1/std deviation?
-4. Allow for treating weights as model parameters - I don't really like this because I think it makes more sense that weights are physically motivated by the uncertainty of the measurement, _not_ a parameter
+2. Support EBEF
+3. Upgrade emcee to try differential evolution move to rescue stranded walkers
+4. Wights scale by 1/variance rather than 1/std deviation?
+5. Allow for treating weights as model parameters - I don't really like this because I think it makes more sense that weights are physically motivated by the uncertainty of the measurement, _not_ a parameter
 
 ### Easy stuff
 1. LaTeX repr as `FormattedParameter._repr_latex_()` 
