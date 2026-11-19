@@ -1,7 +1,7 @@
 
 ## Features
 1. Support 3rd generation modeling
-2. Model selection for ordering partitioned model (WIP at https://github.com/bocklund/ESPEI/tree/partitioned-ordering-fitting)
+2. Model selection for ordering partitioned model (WIP at https://github.com/bocklund/ESPEI/tree/partitioned-ordering-fitting). Note that when we test this that PyCalphad might break `Model.models["ord"]` later to fix https://github.com/pycalphad/pycalphad/issues/318
 3. Support EBEF
 4. Upgrade emcee to try differential evolution move to rescue stranded walkers
 5. Wights scale by 1/variance rather than 1/std deviation?
