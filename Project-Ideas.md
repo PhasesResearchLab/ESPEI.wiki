@@ -40,3 +40,7 @@
 1. Remove ridge alpha. Ridge alpha makes sense less sense for us in this domain that does a machine learning problem because the parameters have physical meaning and making them artificially smaller doesn't make sense. It's hard to imagine how the ridge regression problem could not be solved through weighting and parameter selection. The only thing those things cannot do is to lower the magnitude of a parameter, but does that really matter? It's hard to do it in a systematic way (rather than just introducing fictitious data) and it's meaningless once parameter refinement starts.
 2. Change fitting step API to not have to go into the `Model._dbe`. This is both a code cleanliness (separation of `Database` and `Model`) and performance (no rebuilding `Model`).
 3. All test should test residuals instead of probabilities
+4. Drop use of deprecated `Model.shift_reference_state`
+5. Make desk optional (`optional-dask` vs. `make-dask-distributed-optional-with-pluggable-parallelization` branches) - the goal of this was to support being able to ship wasm for demos on try.pycalphad.org and to simplify dependencies if we don't need parallelization
+6. activity residual builds new Workspace for every sample, expensive and unnecessary
+7. may be a potential bug if the database's sublattice model is not as general as a datasets's sublattice model. Needs a test (both parameterization and refinement to verify)
