@@ -1,0 +1,10 @@
+- Ag-Cu: simple fcc/liquid eutectic
+- Other simple systems:
+	- Eutectics: Al-Ge, Al-Si, Be-Si, Bi-Sn, Ga-Sn, Pb-Sb, Pb-Sn, 
+	- Few intermetallics: **Ca-Mg**, Ga-Sb, Ge-Mg, Mg-Pb, Mg-Si, 
+	- Peritectic: **K-Na**
+- Moderate complexity
+	- Al-Zn
+	- Au-Cu: ordering
+	- Be-Ge: several intermetallics
+	- Ba-Mg: several intermetallics
